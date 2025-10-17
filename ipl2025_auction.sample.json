@@ -1,0 +1,38 @@
+[
+  {
+    "id": "p1",
+    "name": "S Tedeher",
+    "role": "BAT",
+    "country": "IND",
+    "basePrice": 2000000,
+    "lastPrice": 15000000,
+    "imageUrl": ""
+  },
+  {
+    "id": "p2",
+    "name": "V Kohla",
+    "role": "BAT",
+    "country": "IND",
+    "basePrice": 2000000,
+    "lastPrice": 17500000,
+    "imageUrl": ""
+  },
+  {
+    "id": "p3",
+    "name": "J Bumh",
+    "role": "BOW",
+    "country": "IND",
+    "basePrice": 2000000,
+    "lastPrice": 16000000,
+    "imageUrl": ""
+  },
+  {
+    "id": "p4",
+    "name": "R Jadej",
+    "role": "AR",
+    "country": "IND",
+    "basePrice": 2000000,
+    "lastPrice": 14000000,
+    "imageUrl": ""
+  }
+]

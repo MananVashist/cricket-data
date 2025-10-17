@@ -1,0 +1,158 @@
+[
+  {
+    "id": "s-tedeher",
+    "name": "S Tedeher",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 45.2,
+      "bowlAvg": 32.1,
+      "runs": 5000,
+      "wickets": 10,
+      "matches": 150
+    }
+  },
+  {
+    "id": "v-kohla",
+    "name": "V Kohla",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 52.8,
+      "bowlAvg": 0,
+      "runs": 12000,
+      "wickets": 4,
+      "matches": 250
+    }
+  },
+  {
+    "id": "r-sharman",
+    "name": "R Sharman",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 48.1,
+      "bowlAvg": 0,
+      "runs": 10000,
+      "wickets": 2,
+      "matches": 230
+    }
+  },
+  {
+    "id": "k-rahl",
+    "name": "K Rahl",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 42.3,
+      "bowlAvg": 0,
+      "runs": 6000,
+      "wickets": 0,
+      "matches": 160
+    }
+  },
+  {
+    "id": "j-bumh",
+    "name": "J Bumh",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 12.5,
+      "bowlAvg": 21.3,
+      "runs": 500,
+      "wickets": 210,
+      "matches": 130
+    }
+  },
+  {
+    "id": "y-chahl",
+    "name": "Y Chahl",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 10.2,
+      "bowlAvg": 23.8,
+      "runs": 300,
+      "wickets": 175,
+      "matches": 120
+    }
+  },
+  {
+    "id": "h-pandey",
+    "name": "H Pandey",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 32.0,
+      "bowlAvg": 28.1,
+      "runs": 3500,
+      "wickets": 65,
+      "matches": 110
+    }
+  },
+  {
+    "id": "s-gilll",
+    "name": "S Gilll",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 49.5,
+      "bowlAvg": 0,
+      "runs": 4000,
+      "wickets": 0,
+      "matches": 90
+    }
+  },
+  {
+    "id": "a-rahne",
+    "name": "A Rahne",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 39.0,
+      "bowlAvg": 0,
+      "runs": 4500,
+      "wickets": 0,
+      "matches": 140
+    }
+  },
+  {
+    "id": "m-agaral",
+    "name": "M Agaral",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 38.2,
+      "bowlAvg": 0,
+      "runs": 4200,
+      "wickets": 0,
+      "matches": 130
+    }
+  },
+  {
+    "id": "r-jadej",
+    "name": "R Jadej",
+    "country": "IND",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 33.7,
+      "bowlAvg": 28.0,
+      "runs": 3000,
+      "wickets": 200,
+      "matches": 150
+    }
+  },
+  {
+    "id": "m-starc",
+    "name": "M Starc",
+    "country": "AUS",
+    "imageUrl": "",
+    "stats": {
+      "batAvg": 18.2,
+      "bowlAvg": 22.2,
+      "runs": 800,
+      "wickets": 250,
+      "matches": 120
+    }
+  }
+]
